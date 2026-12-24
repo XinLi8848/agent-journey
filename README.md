@@ -57,12 +57,20 @@ agent-journey/
 ├─ README.md
 ├─ .env.example
 ├─ .gitignore
+├─ requirements.txt
 ├─ docs/
 │  └─ week-01-plan.md
+├─ data/
+│  ├─ README.md
+│  ├─ synthetic_docs/        # 24 份模拟制度文档
+│  └─ chunks.jsonl           # 由切块脚本生成
 ├─ progress/
 │  └─ day-01.md
 ├─ src/
+│  ├─ day1_api_smoke.py
+│  └─ day1_chunk_docs.py
 └─ tests/
+   └─ test_chunk_docs.py
 ```
 
 ## 配置
@@ -81,6 +89,15 @@ python -m venv .venv
 ```
 
 首个脚本会用 `.env` 里的配置调用 DeepSeek，并打印回答、耗时和 token 用量。它关闭了思考模式，适合第一次跑通链路。
+
+### Day 1：把制度文档切成带来源的 chunks
+
+```powershell
+.\.venv\Scripts\python.exe src\day1_chunk_docs.py
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
+当前数据：24 份完全虚构的制度文档 → 72 个 chunks。每个 chunk 继承 `doc_id`、标题、部门、生效日期、`allowed_roles` 和源文件路径；块文本带“【制度标题 · 小节】”前缀。数据说明见 [data/README.md](data/README.md)。
 
 ## 文档
 
