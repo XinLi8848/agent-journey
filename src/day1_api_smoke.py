@@ -53,7 +53,7 @@ def main() -> int:
                 },
                 {
                     "role": "user",
-                    "content": "请用一句话说明：Agent 和普通聊天机器人最大的区别是什么？",
+                    "content": "请用一句话说明：RAG与微调的区别",
                 },
             ],
             max_tokens=200,
