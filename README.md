@@ -17,8 +17,8 @@
 
 | 天数 | 重点 | 当日产出 | 状态 |
 |---|---|---|---|
-| Day 1 | Python 诊断、Agent 全景图、模型 API、文档切块 | API 调通 + 带来源的 chunks + Agent 六块图 | ⬜ |
-| Day 2 | 手写最小 Agent、推理方式、提示词/上下文、记忆概念 | 原生工具循环 + 一页对比 + 200 字循环说明 | ⬜ |
+| Day 1 | Python 诊断、Agent 全景图、模型 API、文档切块 | API 调通 + 带来源的 chunks + Agent 六块图 | ✅ 已完成 |
+| Day 2 | 手写最小 Agent、推理方式、提示词/上下文、记忆概念 | 原生工具循环 + 一页对比 + 200 字循环说明 | 🟡 代码完成，待口述复述 |
 | Day 3 | RAG 最小知识库 | 带引用的问答 + 检索/生成分开评估 | ⬜ |
 | Day 4 | RAG + 工具 + 人工确认 + 小评估 | v0.1 核心闭环 + 15–20 条评测记录 | ⬜ |
 | Day 5 | 冻结功能、作品包装、简历 | README、演示视频、一页简历 | ⬜ |
@@ -59,18 +59,23 @@ agent-journey/
 ├─ .gitignore
 ├─ requirements.txt
 ├─ docs/
-│  └─ week-01-plan.md
+│  ├─ week-01-plan.md
+│  ├─ day1-agent-map.md
+│  └─ day2-agent-patterns.md
 ├─ data/
 │  ├─ README.md
 │  ├─ synthetic_docs/        # 24 份模拟制度文档
 │  └─ chunks.jsonl           # 由切块脚本生成
 ├─ progress/
-│  └─ day-01.md
+│  ├─ day-01.md
+│  └─ day-02.md
 ├─ src/
 │  ├─ day1_api_smoke.py
-│  └─ day1_chunk_docs.py
+│  ├─ day1_chunk_docs.py
+│  └─ day2_minimal_agent.py
 └─ tests/
-   └─ test_chunk_docs.py
+   ├─ test_chunk_docs.py
+   └─ test_minimal_agent.py
 ```
 
 ## 配置
@@ -99,11 +104,23 @@ python -m venv .venv
 
 当前数据：24 份完全虚构的制度文档 → 72 个 chunks。每个 chunk 继承 `doc_id`、标题、部门、生效日期、`allowed_roles` 和源文件路径；块文本带“【制度标题 · 小节】”前缀。数据说明见 [data/README.md](data/README.md)。
 
+### Day 2：手写最小 Agent
+
+```powershell
+.\.venv\Scripts\python.exe src\day2_minimal_agent.py
+# 换一个问题：
+.\.venv\Scripts\python.exe src\day2_minimal_agent.py --question "帮我算一下 (128 + 256) * 3"
+```
+
+脚本演示“模型决定调用工具→Python 执行→结果回填→模型继续”的完整循环。它不依赖 LangChain/LangGraph，只用原生 OpenAI 兼容接口。
+
 ## 文档
 
 - [本周学习路线：7 天投递冲刺（文章融合版）](docs/week-01-plan.md)
 - [Day 1 图解：Agent 的六个部件](docs/day1-agent-map.md)
+- [Day 2：固定工作流、ReAct 与 Plan-and-Execute](docs/day2-agent-patterns.md)
 - [Day 1 学习日志模板](progress/day-01.md)
+- [Day 2 学习日志](progress/day-02.md)
 
 ## 工作规则
 
