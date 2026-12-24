@@ -102,6 +102,7 @@ python -m venv .venv
 ## 文档
 
 - [本周学习路线：7 天投递冲刺（文章融合版）](docs/week-01-plan.md)
+- [Day 1 图解：Agent 的六个部件](docs/day1-agent-map.md)
 - [Day 1 学习日志模板](progress/day-01.md)
 
 ## 工作规则

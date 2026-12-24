@@ -8,7 +8,7 @@
 - [x] GitHub 仓库建立并完成第一次 commit
 - [x] 模型 API 调用成功（不提交密钥）
 - [x] 20–30 份模拟制度文档切成带来源的 chunk
-- [ ] 画出 Agent 六块图：模型、上下文/提示词、工具、记忆、检索、循环
+- [x] 画出 Agent 六块图：模型、上下文/提示词、工具、记忆、检索、循环（见 `docs/day1-agent-map.md`，待用自己的话复述）
 - [ ] 写下 Python 诊断中发现的三个缺口
 
 ## 今日证据
@@ -18,6 +18,7 @@
   - 基础问题：`deepseek-flash` 耗时 0.61s，input=39 / output=24 / total=63 tokens
   - 练习：把问题改为“RAG与微调的区别”后耗时 0.87s，input=35 / output=21 / total=56 tokens
   - 24 份模拟制度文档经切块得到 72 个 chunks，平均 110.3 字符；5 个单元测试通过
+- 图示：`docs/day1-agent-map.md`
 - 能口头解释的三件事：
 
 ## 卡点

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import unittest
+from pathlib import Path
 
 from src.day1_chunk_docs import (
     build_document_chunks,
@@ -69,7 +70,8 @@ allowed_roles:
         self.assertEqual(chunk["allowed_roles"], ["employee"])
 
     def test_real_synthetic_dataset_builds_valid_chunks(self) -> None:
-        docs = load_documents(__import__("pathlib").Path("data/synthetic_docs"))
+        data_dir = Path(__file__).resolve().parents[1] / "data" / "synthetic_docs"
+        docs = load_documents(data_dir)
         self.assertEqual(len(docs), 24)
         all_chunks = [
             chunk
