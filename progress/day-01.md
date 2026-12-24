@@ -1,20 +1,20 @@
 # Day 1 学习日志
 
-日期：
+日期：2026-12-24
 有效学习时长：
 
 ## 今日交付
 
-- [ ] GitHub 仓库建立并完成第一次 commit
-- [ ] 模型 API 调用成功（不提交密钥）
+- [x] GitHub 仓库建立并完成第一次 commit
+- [x] 模型 API 调用成功（不提交密钥）
 - [ ] 20–30 份模拟制度文档切成带来源的 chunk
 - [ ] 画出 Agent 六块图：模型、上下文/提示词、工具、记忆、检索、循环
 - [ ] 写下 Python 诊断中发现的三个缺口
 
 ## 今日证据
 
-- 代码/commit：
-- 截图或运行记录：
+- 代码/commit：`src/day1_api_smoke.py`、`requirements.txt`
+- 截图或运行记录：2026-12-24 运行成功；`deepseek-flash` 返回回答，耗时 0.61s，input=39 / output=24 / total=63 tokens
 - 能口头解释的三件事：
 
 ## 卡点

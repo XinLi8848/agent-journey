@@ -71,6 +71,17 @@ agent-journey/
 2. 在 `.env` 中填入自己的模型服务地址、模型名和 API key。
 3. **不要提交 `.env`**，不要把密钥写进代码、README、截图或日志。
 
+## 快速开始
+
+```powershell
+# 在仓库根目录执行
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe src\day1_api_smoke.py
+```
+
+首个脚本会用 `.env` 里的配置调用 DeepSeek，并打印回答、耗时和 token 用量。它关闭了思考模式，适合第一次跑通链路。
+
 ## 文档
 
 - [本周学习路线：7 天投递冲刺（文章融合版）](docs/week-01-plan.md)
