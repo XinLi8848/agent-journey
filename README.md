@@ -120,6 +120,7 @@ python -m venv .venv
 - [Day 1 图解：Agent 的六个部件](docs/day1-agent-map.md)
 - [Day 2：固定工作流、ReAct 与 Plan-and-Execute](docs/day2-agent-patterns.md)
 - **[Day 1–2 学习手册：从 API 调用到最小 Agent](docs/day1-2-study-guide.md)**（知识总结、代码地图、自测题与实操任务）
+- **[初步阶段学习补充：用《深入理解 AI Agent》第 1–2 章升级认知](docs/stage1-book-supplement.md)**（两个公式、观测/动作空间、Harness 五项功能、上下文工程、护栏与阅读路线）
 - [Day 1 学习日志模板](progress/day-01.md)
 - [Day 2 学习日志](progress/day-02.md)
 
