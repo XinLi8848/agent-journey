@@ -114,6 +114,15 @@ python -m venv .venv
 
 脚本演示“模型决定调用工具→Python 执行→结果回填→模型继续”的完整循环。它不依赖 LangChain/LangGraph，只用原生 OpenAI 兼容接口。
 
+### Day 3（进行中）：先写一个不调用模型的关键词检索器
+
+```powershell
+.\.venv\Scripts\python.exe src\day3_keyword_search.py
+.\.venv\Scripts\python.exe src\day3_keyword_search.py --query "发票报销逾期多久不予报销"
+```
+
+这是检索的第一小步：把中文切成二字 token，按“查询 token 有多少出现在 chunk 中”打分，返回 top-k。它还不是最终检索方案——下一步会比较 BM25/embedding，并把检索结果交给模型。
+
 ## 文档
 
 - [本周学习路线：7 天投递冲刺（文章融合版）](docs/week-01-plan.md)
