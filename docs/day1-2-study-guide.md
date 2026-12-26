@@ -653,7 +653,7 @@ print(target["allowed_roles"])
 .\.venv\Scripts\python.exe src\day2_minimal_agent.py --question "帮我计算 (128 + 256) * 3"
 ```
 
-验收：不看代码能说出 `messages` 从 2 条变成 6 条左右的过程。
+验收：不看代码能说出第二次模型调用前，`messages` 从 2 条变成 5 条的过程（system、user、assistant(tool_calls)、两条 tool 结果；最终回答只作为返回值，不再 append）。
 
 ### 任务 D：写一个自己的第三工具（可选，强烈推荐）
 
